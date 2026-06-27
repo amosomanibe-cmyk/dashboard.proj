@@ -1,0 +1,652 @@
+/* 
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+*/
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+ 
+     
+}
+body {
+    background-color: #f3effc;
+}
+
+.header-logo {
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 1rem;
+}
+
+.header-logo i {
+    color: #3323cc;
+}
+
+.header-logo h2 {
+    margin-left: 0.5rem;
+    color: #3323cc;
+}
+
+header img {
+    width: 30px;
+    height: 30px;
+    border-radius: 45%;
+    margin-right: 1rem;
+    cursor: pointer;
+}
+
+header {
+    padding: .7rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #f3effc; 
+    border-bottom: 2px solid #dcd8e5;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+/* MAIN */
+.op-class {
+    font-family: "Poppins", sans-serif;
+    background-color: #f3effc;
+    height: auto;
+    padding: 0 1rem 0 1rem;
+}
+
+.op-sub {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 4rem;
+}
+
+.op-sub-sec {
+    display: flex;
+    align-items: center;
+
+    gap: 0.5rem;
+}
+
+#undo {
+    color: #001e2f;
+    background: #c7c4d8;
+}
+
+.op-sub-sec button {
+    padding: 0.5rem 0.8rem;
+    background-color: #2617cf;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+.op-sub-sec button:hover {
+    opacity: 0.7;
+}
+
+.op-sub-sec button span {
+    margin-right: 0.4rem;
+}
+
+
+.date {
+    margin-top: 3rem;
+    padding-bottom: 7rem;
+}
+.date ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    /* margin: 0; */
+    /* padding: 0; */
+}
+
+
+
+.date ul li {
+    border: 1px solid #777587;
+    border-radius: 10px;
+    list-style: none;
+    padding: 5px 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.date ul li:first-child {
+    color:#2617cf ;
+}
+
+/* TASK */
+.task-div {
+    font-family: "Poppins", sans-serif;
+    background-color: #f3effc;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding: 0 1rem 5rem 1rem;
+    
+}
+.task-div-child {
+    background-color: #ffffff;
+    padding: 0.3rem 0.2rem;
+    border-radius: 10px;
+    /* margin: 0 1rem; */
+    padding-top: 1rem;
+    padding-left: 1rem;
+    border: 2px solid #dcd8e5;
+}
+
+.test-num {
+    font-size: 25px;
+    font-weight: 900;
+    margin-top: .8rem;
+
+}
+.test-num span {
+    font-size: 14px;
+}
+.num-digit{
+    color: #117219;
+}
+.num-last {
+    color: #ba1a1a;
+}
+
+/* ACT VOL */
+.activity-vol {
+    font-family: "Poppins", sans-serif;
+    background-color: #ffffff;
+    height: 20rem;
+    width: 97%;
+    margin: 0 auto;
+    padding: 0 1rem;
+    border-radius: 10px;
+
+    border: 2px solid #dcd8e5;
+}
+
+.act-div-first {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.act-div-first i {
+    /* color: #2617cf; */
+}
+
+.act-div-first{
+    margin-top: 1.5rem;
+    /* border: 1px solid; */
+}
+
+.vet-chart {
+    background: linear-gradient(to bottom,#ffffff, #dad7ff);
+    /* display: grid; */
+    /* grid-template-columns: 1fr 1fr 1fr 1fr 1fr; */
+    /* gap: 1rem; */
+    height: 200px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 3rem;
+    /* flex-direction: ; */
+    /* margin-top: 1rem; */
+
+    /* border-bottom: 5px solid orange; */
+    /* border-top: 5px solid orange; */
+    margin-top: 1.5rem;
+    /* margin-bottom: 00; */
+    /* padding: 10px; */
+}
+
+.vet-chart div {
+    width: 8px;
+    background-color: red;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 2px;
+}
+
+.vet-chart .vet-one {
+    background-color: #625d9e;
+    height: 4rem;
+}
+.vet-chart .vet-two {
+    background-color: #4b40c2;
+    height: 8rem;
+}
+.vet-chart .vet-three {
+    background-color: #2617cf;
+    height: 5rem;
+}
+.vet-chart .vet-four {
+    background-color: rgb(71, 65, 129, 90% );
+    height: 7rem;
+}
+.vet-chart .vet-five {
+    background-color: rgb(77, 68, 227, 60%);
+    
+    height: 10rem;
+}
+
+.bar-y {
+    display: flex;
+    justify-content: space-between;
+    margin-top: .5rem;
+}
+
+/* act-vol-sec */
+.act-vol-sec {
+    font-family: "Poppins", sans-serif;
+    background-color: #ffffff;
+    height: auto;
+    width: 97%;
+    margin: 0 auto;
+    padding: 0 1rem 2rem 1rem;
+
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    border: 2px solid #dcd8e5;
+}
+
+
+
+.act-vol-sec {
+    margin-top: 3rem;
+}
+
+.hor-line,
+.hor-line-sec,
+.hor-line-third {
+    height: 5px;
+    width: 100%;
+    background: #f3effc;
+    margin-top: .5rem;
+}
+
+.hori-sec {
+    margin-top: 1rem;
+}
+
+.hori-ter {
+    display: flex;
+    justify-content: space-between;
+    
+}
+.hor-line-sub {
+    height: 5px;
+    width: 98.2%;
+    background: #3525cd;
+}
+
+.hori-ter p:nth-child(2) {
+    color: #3525cd;
+}
+
+.hor-line-sub-sec {
+    background-color: #004666;
+    height: 5px;
+    width: 94.5%;
+}
+
+#hori-per {
+    color: #004666;
+}
+
+.hor-line-sub-third {
+    background-color: #7e3000;
+    height: 5px;
+    width: 89.1%;
+}
+#hori-per-third {
+    color: #7e3000;
+}
+
+
+/* rec-act */
+.rec-act {
+     /* background-color: #ffffff; */
+     font-family: "Poppins", sans-serif;
+    padding: 0 1.5rem;
+    height: auto;
+    margin-bottom: 5rem;
+}
+
+.act-div-first p {
+    color: #3525cd;
+    cursor: pointer;
+    font-weight: 800;
+}
+
+.act-div-first p::after {
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #3525cd;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+.act-div-first p:hover::after {
+    width: 100%;
+}
+
+.rec-act-sub {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.act-sub-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub-icon-first {
+    padding: .5rem;
+    height: auto;
+    color: #0b4e04;
+    background:#dbf1d8;
+    border-radius: 5px;
+}
+
+.sub-icon-sec {
+    padding: .5rem;
+    height: auto;
+    color: #3525cd;
+    background:#dad7ff;
+    border-radius: 5px;
+}
+.sub-icon-third {
+    padding: .5rem;
+    height: auto;
+    color: #7e3000;
+    background:#ffdad6;
+    border-radius: 5px;
+}
+
+
+
+.act-sub {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    background: #ffffff;
+    border: 2px solid #dcd8e5;
+    border-radius: 10px;
+    
+    padding: 1rem;
+}
+
+.activities {
+    margin-left: 0.7rem;
+}
+
+.activities p {
+    font-weight: lighter;
+    margin-top: 0.2rem;
+}
+
+
+#status {
+    text-transform: uppercase;
+    padding: 0.2rem 0.6rem;
+    background: #dbf1d8;
+    border-radius: 10px;
+}
+#status p {
+    font-size: 12px;
+    color: #0b4e04;
+    font-weight: bold;
+}
+
+#status-sec {
+    text-transform: uppercase;
+    padding: 0.2rem 0.6rem;
+    background: #dad7ff;
+    border-radius: 10px;
+}
+#status-sec p {
+    font-size: 12px;
+    color: #3525cd;
+    font-weight: bold;
+}
+
+#status-third {
+    text-transform: uppercase;
+    padding: 0.2rem 0.6rem;
+    background: #ffdad6;
+    
+    border-radius: 10px;
+}
+#status-third p {
+    font-size: 12px;
+    color: #7e3000;
+    font-weight: bold;
+}
+
+/* footer */
+
+footer {
+    font-family: "Poppins", sans-serif;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 2rem;
+    padding-bottom: 1.2rem;
+    position: sticky;
+    bottom: 0;
+    z-index: 1000;
+}
+
+footer div:first-child {
+    background-color: #2617cf;
+    padding: 0.5rem  0.7rem;
+    text-align: center;
+    border-radius: 7px;
+    cursor: pointer;
+}
+footer div:first-child p {
+    color: #dbf1d8;
+}
+
+footer div {
+    color: #1b1b24;
+    background-color: #ffffff;
+    /* background-color: red; */
+    padding: 0.5rem  0.7rem;
+    text-align: center;
+    border-radius: 7px;
+    cursor: pointer;
+
+    /* border: 1px solid; */
+}
+.foo-sub:hover {
+    background: #e4e1ee;
+}
+
+footer svg {
+    width: 18px;
+    /* margin-top: 1px; */
+    position: relative;
+    top: 2px;
+}
+
+
+/*  */
+@media (max-width:767px) {
+    /* task-div */
+    .task-div .test-num {
+        font-size: 1.3rem;
+    }
+
+    /* activity-vol */
+    .bar-y div {
+        font-size: .8rem;
+    }
+
+    /* rec-act */
+    .act-div-first h2 {
+        font-size: 1.3rem;
+    }
+    .act-div-first p {
+        font-size: .8rem;
+    }
+    .activities h3 {
+        font-size: 1rem;
+    }
+    .activities p {
+        font-size: .8rem;
+    }
+    #status p,
+    #status-sec p,
+    #status-third p{
+        font-size: .6rem;
+    }
+
+    /* footer */
+    footer div p {
+        font-size: .9rem;
+    }
+}
+
+@media(max-width:400px) {
+    .header-logo h2 {
+        font-size: 1rem;
+    }
+
+    .op-sub h3 {
+        font-size: 1.5rem;
+    }    
+
+    .op-sub h3 span,
+    .op-sub p span {
+        display: block;
+    }
+    .op-sub p {
+        font-size: .9rem;
+        margin-top: .3rem;
+    }
+
+    .op-sub {
+        /* border: 2px solid; */
+    }
+    
+
+    /* note i"ll redo this part */
+    .op-sub-sec {
+    position: relative;
+    top: -2rem;
+
+    /* gap: 0.5rem; */
+    /* border: 1px solid; */
+}
+    .op-sub-sec button {
+        font-size: 12px;
+    }
+
+    .date {
+        overflow-x: auto;
+    }
+
+    .date ul {
+        width: max-content;
+    }
+
+    .date ul li {
+        font-size: 12px;
+        padding-left: .7rem;
+        padding-right: .7rem;
+    }
+    .date ul i {
+        padding-left: .3rem;
+    }
+
+    /*  */
+    .text-alp {
+        font-size: 12px;
+    }
+    .task-div .num-digit,
+    .task-div .num-last,
+    .task-div .num-third {
+        font-size: 12px;
+    }
+    
+    /*  */
+    .act-div-first h3{
+        font-size: 14px;
+    }
+    .activity-vol .vet-chart {
+        gap: 0;
+        /* border: 2px solid?; */
+    }
+    .activity-vol .bar-y div {
+        font-size: 10px;
+    }
+
+    /*  */
+    .act-div-first h3 {
+        font-size: 14px;
+    }
+    .hori-ter p {
+        font-size: 12px;
+    }
+
+    /*  */
+    .act-div-first h2 {
+        font-size: 18px;
+    }
+    .act-div-first p {
+        font-size: 14px;
+    }
+    .activities h3 {
+        font-size: 14px;
+    }
+    .activities p {
+        font-size: 10px;
+    }
+    #status p,
+    #status-sec p,
+    #status-third p {
+        font-size: 8px;
+        
+    }
+
+    /*  */
+    footer div {
+        padding-top: 1rem;
+        padding-bottom: .2rem;
+    }
+    footer div p{
+        font-size: 12px;
+    }
+}
